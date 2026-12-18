@@ -1,0 +1,4 @@
+interface:
+  display_name: "制题与研发成本核算"
+  short_description: "核算 Benchmark 制题、Solver、Judger 与研发损耗，输出合并单元格成本总表"
+  default_prompt: "使用 $benchmark-cost-accounting 核算这批题目的制题与研发成本，输出合并单元格总表及可追溯的费用明细。"
